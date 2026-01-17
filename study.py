@@ -339,7 +339,7 @@ else:
 # Footer
 st.divider()
 st.markdown("""
-<div style='text-align: center; color: gray;'>
-    <p>Built with Streamlit and Groq AI | Your personal AI study companion 📚</p>
+<div style='text-align: center; font-weight: bold;'>
+    Built by Aayush Panchal
 </div>
 """, unsafe_allow_html=True)
